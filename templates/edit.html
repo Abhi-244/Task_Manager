@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<form method="POST">
+    <input type="text" name="task_name" value="{{ task.name }}" required>
+    <button type="submit">Update Task</button>
+</form>
+<a href="{{ url_for('index') }}">Back</a>
+{% endblock %}
